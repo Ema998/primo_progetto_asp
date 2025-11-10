@@ -1,10 +1,18 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Kindaras\\Desktop\\Git\\primo_progetto_asp\\GestionePartite\\",
+  "WorkspaceRootPath": "C:\\Users\\marco\\Desktop\\Asp\\primo_progetto_asp\\GestionePartite\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Kindaras\\Desktop\\Git\\primo_progetto_asp\\GestionePartite\\GestionePartite\\Data\\Migrations\\20251024154343_CreateInitialData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:GestionePartite\\Data\\Migrations\\20251024154343_CreateInitialData.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{F5FEEFA2-8E92-45E8-BB77-90E62699F503}|GestionePartite\\GestionePartite.csproj|c:\\users\\marco\\desktop\\asp\\primo_progetto_asp\\gestionepartite\\gestionepartite\\areas\\identity\\pages\\account\\confirmemail.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F5FEEFA2-8E92-45E8-BB77-90E62699F503}|GestionePartite\\GestionePartite.csproj|solutionrelative:gestionepartite\\areas\\identity\\pages\\account\\confirmemail.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5FEEFA2-8E92-45E8-BB77-90E62699F503}|GestionePartite\\GestionePartite.csproj|c:\\users\\marco\\desktop\\asp\\primo_progetto_asp\\gestionepartite\\gestionepartite\\areas\\identity\\pages\\account\\_statusmessage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5FEEFA2-8E92-45E8-BB77-90E62699F503}|GestionePartite\\GestionePartite.csproj|solutionrelative:gestionepartite\\areas\\identity\\pages\\account\\_statusmessage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F5FEEFA2-8E92-45E8-BB77-90E62699F503}|GestionePartite\\GestionePartite.csproj|c:\\users\\marco\\desktop\\asp\\primo_progetto_asp\\gestionepartite\\gestionepartite\\areas\\identity\\pages\\account\\confirmemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F5FEEFA2-8E92-45E8-BB77-90E62699F503}|GestionePartite\\GestionePartite.csproj|solutionrelative:gestionepartite\\areas\\identity\\pages\\account\\confirmemail.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,19 +22,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_StatusMessage.cshtml",
+              "DocumentMoniker": "C:\\Users\\marco\\Desktop\\Asp\\primo_progetto_asp\\GestionePartite\\GestionePartite\\Areas\\Identity\\Pages\\Account\\_StatusMessage.cshtml",
+              "RelativeDocumentMoniker": "GestionePartite\\Areas\\Identity\\Pages\\Account\\_StatusMessage.cshtml",
+              "ToolTip": "C:\\Users\\marco\\Desktop\\Asp\\primo_progetto_asp\\GestionePartite\\GestionePartite\\Areas\\Identity\\Pages\\Account\\_StatusMessage.cshtml",
+              "RelativeToolTip": "GestionePartite\\Areas\\Identity\\Pages\\Account\\_StatusMessage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T22:44:02.925Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "20251024154343_CreateInitialData.cs",
-              "DocumentMoniker": "C:\\Users\\Kindaras\\Desktop\\Git\\primo_progetto_asp\\GestionePartite\\GestionePartite\\Data\\Migrations\\20251024154343_CreateInitialData.cs",
-              "RelativeDocumentMoniker": "GestionePartite\\Data\\Migrations\\20251024154343_CreateInitialData.cs",
-              "ToolTip": "C:\\Users\\Kindaras\\Desktop\\Git\\primo_progetto_asp\\GestionePartite\\GestionePartite\\Data\\Migrations\\20251024154343_CreateInitialData.cs",
-              "RelativeToolTip": "GestionePartite\\Data\\Migrations\\20251024154343_CreateInitialData.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAACaAAAAAAAAAA==",
+              "Title": "ConfirmEmail.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\marco\\Desktop\\Asp\\primo_progetto_asp\\GestionePartite\\GestionePartite\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml.cs",
+              "RelativeDocumentMoniker": "GestionePartite\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml.cs",
+              "ToolTip": "C:\\Users\\marco\\Desktop\\Asp\\primo_progetto_asp\\GestionePartite\\GestionePartite\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml.cs",
+              "RelativeToolTip": "GestionePartite\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwC8AAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-24T15:43:43.456Z",
+              "WhenOpened": "2025-11-10T22:40:41.651Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ConfirmEmail.cshtml",
+              "DocumentMoniker": "C:\\Users\\marco\\Desktop\\Asp\\primo_progetto_asp\\GestionePartite\\GestionePartite\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "RelativeDocumentMoniker": "GestionePartite\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "ToolTip": "C:\\Users\\marco\\Desktop\\Asp\\primo_progetto_asp\\GestionePartite\\GestionePartite\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "RelativeToolTip": "GestionePartite\\Areas\\Identity\\Pages\\Account\\ConfirmEmail.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T22:40:41.046Z",
               "EditorCaption": ""
             }
           ]
