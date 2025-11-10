@@ -2,8 +2,8 @@
 @inject SignInManager<IdentityUser> SignInManager
 @inject UserManager<IdentityUser> UserManager
 
-<nav class="bg-dark text-white p-3 vh-100 d-flex flex-column" style="width: 220px;">
-    <h4 class="text-center mb-4">I Tornei Di Stocazzo</h4>
+<nav class="bg-dark text-white p-3 vh-100 d-flex flex-column" style="width: 220px">
+    <h4 class="text-center mb-4 mt-3">I Tornei Di Stocazzo</h4>
     @if (SignInManager.IsSignedIn(User))
     {
         var isAdmin = User.IsInRole("Admin");

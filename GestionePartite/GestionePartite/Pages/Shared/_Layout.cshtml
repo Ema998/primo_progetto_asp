@@ -11,15 +11,18 @@
 </head>
 <body>
     <div class="d-flex">
-        @await Html.PartialAsync("_SideMenu")
+        @if (!ViewData["HideSidebar"]?.Equals(true) ?? true)
+        {
+            @await Html.PartialAsync("_SideMenu")
+        }
         <main role="main" class="flex-fill p-4">
             @RenderBody()
         </main>
     </div>
 
     <footer class="border-top footer text-muted">
-        <div class="container">
-            &copy; 2025 - GestionePartite - <a asp-area="" asp-page="/Privacy">Privacy</a>
+        <div class="container text-center">
+            &copy; 2025 - GestionePartite  <!-- - <a asp-area="" asp-page="/Privacy">Privacy</a> -->
         </div>
     </footer>
 

@@ -16,7 +16,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GestionePartite")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+85a19dcd55c4647a424a7a2ae9dbba386542ea2a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8ad463b9dda501d3f1ae036faa618237946caec0")]
 [assembly: System.Reflection.AssemblyProductAttribute("GestionePartite")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GestionePartite")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
